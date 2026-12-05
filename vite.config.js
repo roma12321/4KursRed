@@ -10,7 +10,7 @@ export default defineConfig({
     vue(),
     vueDevTools(),
   ],
-  base: '/4KursRed/',
+  base: '/мое/',
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url)),
