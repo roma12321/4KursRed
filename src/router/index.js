@@ -1,9 +1,5 @@
 import { createWebHistory, createRouter } from 'vue-router'
-import HomeViews from '@/views/HomeViews.vue'
-import ContactsView from '@/views/ContactsView.vue'
-import UserView from '@/views/UserView.vue'
-import UsersView from '@/views/UsersView.vue'
-import ProductsView from '@/views/ProductsView.vue'
+
 const routes = [
     {
         path:'/',
@@ -36,8 +32,10 @@ const routes = [
     }
 ]
 
-export const router = createRouter({
-  history: createWebHistory(),
-  routes,
+import { createRouter, createWebHashHistory } from 'vue-router'
+const router = createRouter({
+ history: createWebHashHistory(import.meta.env.BASE_URL),
+ routes,
 })
+
 export default router
